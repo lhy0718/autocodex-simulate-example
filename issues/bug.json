@@ -1,0 +1,5 @@
+{
+  "id": "SIM-101",
+  "title": "Fix calculation edge case",
+  "description": "Simulate a small bug fix flow with tests and review."
+}
